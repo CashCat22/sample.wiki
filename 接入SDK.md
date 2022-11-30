@@ -22,6 +22,25 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，请解压提供的⼴告SDK，�
         implementation(name: 'cashcat-sdk-release-1.1.0', ext: 'aar')
     }
 
-## 兼容性说明
+### 兼容性说明
 ![Dingtalk_20221130143847](https://user-images.githubusercontent.com/119383062/204725485-14f674a5-e8c3-4431-88c2-b77a01671a72.jpg)
 
+### 崩溃日志收集说明
+    //第一步： 获取系统默认的UncaughtException处理器
+    mDefaultHandler = Thread.getDefaultUncaughtExceptionHandler();
+    //第二步： 设置该CrashHandler为程序的默认处理器，并处理捕获异常的逻辑
+    Thread.setDefaultUncaughtExceptionHandler(this);
+    @Override
+    uncaughtException(Thread thread, Throwable ex){
+        APP处理逻辑
+    }
+    //第三步： 将捕获到的异常传递给系统默认的异常处理器来处理
+    mDefaultHandler.uncaughtException(thread, ex);
+
+## 添加权限
+接⼊此SDK，需要相关权限，请在您的App的AndroidManifest.xml⽂件中，添加如下权限：
+    <!--必要权限-->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+相关权限说明， ⻅下表：
+![Dingtalk_20221130144343](https://user-images.githubusercontent.com/119383062/204726279-78a1c025-6553-4441-994f-66c84895479c.jpg)

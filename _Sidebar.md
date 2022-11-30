@@ -17,4 +17,4 @@
 * [Error Code](https://github.com/CashCat22/sample/wiki/SDK%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 
 ## Release Notes
-* ChangeLog
+* [ChangeLog](https://github.com/CashCat22/sample/wiki/%E4%BF%AE%E8%AE%A2%E5%8E%86%E5%8F%B2)

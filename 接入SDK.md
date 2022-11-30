@@ -38,9 +38,28 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，请解压提供的⼴告SDK，�
     mDefaultHandler.uncaughtException(thread, ex);
 
 ## 添加权限
-接⼊此SDK，需要相关权限，请在您的App的AndroidManifest.xml⽂件中，添加如下权限：
+> 接⼊此SDK，需要相关权限，请在您的App的AndroidManifest.xml⽂件中，添加如下权限：
+
     <!--必要权限-->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-相关权限说明， ⻅下表：
+
+> 相关权限说明， ⻅下表：
+
 ![Dingtalk_20221130144343](https://user-images.githubusercontent.com/119383062/204726279-78a1c025-6553-4441-994f-66c84895479c.jpg)
+
+## AndroidManifest.xml配置
+    <application android:usesCleartextTraffic="true" >
+  
+        <activity
+            android:name="com.wgs.sdk.activity.WebActivity"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:screenOrientation="portrait" />
+    </application>
+
+## 代码混淆配置
+> 请确保您的应⽤打包混淆时，请在混淆配置⽂件添加如下配置：
+
+    -keep class com.wgs.sdk.**{ *;}
+    -keep class com.dhcw.sdk.**{*;}
+

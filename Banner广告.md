@@ -1,4 +1,4 @@
-Banner广告(横幅广告)位于app顶部、中部、底部任意一处，展现场景非常灵活。可点击关闭按钮关闭。
+> Banner广告(横幅广告)位于app顶部、中部、底部任意一处，展现场景非常灵活。可点击关闭按钮关闭。
 
     public class DispatchBannerAdActivity extends Activity{
         private ViewGroup container;

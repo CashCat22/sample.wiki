@@ -13,7 +13,7 @@
 * [Native Render Ads](https://github.com/CashCat22/sample/wiki/%E8%87%AA%E6%B8%B2%E6%9F%93%EF%BC%88%E5%8E%9F%E7%94%9F%E9%A1%B5%E9%9D%A2%EF%BC%89)
 
 ## FAQs
-* Problem record
+* [Problem record](https://github.com/CashCat22/sample/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%AE%B0%E5%BD%95)
 * Error Code
 
 ## Release Notes

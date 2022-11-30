@@ -9,7 +9,7 @@
 * [Rewarded Video Ads](https://github.com/CashCat22/sample/wiki/%E6%BF%80%E5%8A%B1%E8%A7%86%E9%A2%91)
 
 ## Non standard ad
-* Float Icon Ads
+* [Float Icon Ads](https://github.com/CashCat22/sample/wiki/%E6%B5%AE%E6%A0%87)
 * Native Render Ads
 
 ## FAQs

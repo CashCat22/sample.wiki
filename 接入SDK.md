@@ -2,12 +2,12 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，请解压提供的⼴告SDK，�
 接⼊过程中可参考压缩包中的SDKDemo进⾏使⽤，具体说明如下。
 
 == 导入aar及SDK依赖包
-将本 SDK 压缩包内的 aar文件 复制到 App/libs 文件夹(没有的话须手动创建), 并将以下代码添加到您 App 的build.gradle中；
+将SDK内的 aar文件 复制到 App/libs 文件夹(没有的话须手动创建), 并将以下代码添加到您 App 的build.gradle中；
 
     repositories {
-        flatDir {
-            dirs 'libs'
-        }
+        flatDir {
+            dirs 'libs'
+        }
     }
     
     dependencies {

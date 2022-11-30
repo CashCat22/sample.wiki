@@ -4,7 +4,7 @@
 * [SDK Initialize](https://github.com/CashCat22/sample/wiki/SDK%E5%88%9D%E5%A7%8B%E5%8C%96)
 
 ## Standard ad
-* Banner Ads
+* [Banner Ads](https://github.com/CashCat22/sample/wiki/Banner%E5%B9%BF%E5%91%8A)
 * Interstitial Ads
 * Rewarded Video Ads
 

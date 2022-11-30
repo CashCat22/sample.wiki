@@ -61,7 +61,26 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
 
 > 相关权限说明， ⻅下表：
 
-![Dingtalk_20221130144343](https://user-images.githubusercontent.com/119383062/204726279-78a1c025-6553-4441-994f-66c84895479c.jpg)
+<table>
+	<tr>
+	    <th>权限名称</th>
+	    <th>⽤途</th>
+	    <th>缺失导致问题</th>
+            <th>是否必须</th>
+	</tr >
+	<tr >
+	    <td>INTERNET</td>
+	    <td>⽹络访问权限</td>
+	    <td>⽆法访问⽹络。拉取不到⼴告</td>
+	    <td>是</td>
+	</tr>
+	<tr >
+	    <td>ACCESS_NETWORK_STATE</td>
+	    <td>访问⽹络状态：检测当前⽹络状态是2G、3G、4G还是WiFi</td>
+	    <td>⽆法获取⽹络状况。严重影响⼴告填充率</td>
+	    <td>是</td>
+	</tr>
+</table>
 
 ### AndroidManifest.xml配置
     <application android:usesCleartextTraffic="true" >

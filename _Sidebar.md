@@ -5,7 +5,7 @@
 
 ## Standard ad
 * [Banner Ads](https://github.com/CashCat22/sample/wiki/Banner%E5%B9%BF%E5%91%8A)
-* Interstitial Ads
+* [Interstitial Ads](https://github.com/CashCat22/sample/wiki/%E6%8F%92%E5%B1%8F%E5%B9%BF%E5%91%8A)
 * Rewarded Video Ads
 
 ## Non standard ad

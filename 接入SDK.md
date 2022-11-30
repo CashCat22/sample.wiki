@@ -22,7 +22,23 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
     }
 
 #### 兼容性说明
-![Dingtalk_20221130143847](https://user-images.githubusercontent.com/119383062/204725485-14f674a5-e8c3-4431-88c2-b77a01671a72.jpg)
+<table>
+	<tr >
+	    <td>Android版本适配范围</td>
+	    <td>minSdkVersion: 16,<br />targetSdkVersion: 28,</td>
+	</tr>
+	<tr >
+	    <td>androidx.appcompat版本</td>
+	    <td>如若使用androidx版本，请在工程中引用androidx.appcompat版本 <br />
+                在项目中的gradle.properties新增配置：<br />
+                android.enableJetifier=true <br />
+                android.useAndroidX=true</td>
+	</tr>
+	<tr >
+	    <td>android.support-v7版本</td>
+	    <td>如若使用v7版本，在工程中引用的android.support版本 ，请使用24.2.0以及以上版本 </td>
+	</tr>
+</table>
 
 #### 崩溃日志收集说明
     //第一步： 获取系统默认的UncaughtException处理器

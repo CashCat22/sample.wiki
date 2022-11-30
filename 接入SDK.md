@@ -1,6 +1,6 @@
 SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com/CashCat22/sample/tree/main/app/libs) 中找到cashcat-sdk-release-xxx.aar。 接⼊过程中可参考[SDKDemo](https://github.com/CashCat22/sample)进⾏使⽤，具体说明如下。
 
-## 导入aar及SDK依赖包
+### 导入aar及SDK依赖包
 将SDK内的 aar文件 复制到 App/libs 文件夹(没有的话须手动创建), 并将以下代码添加到您 App 的build.gradle中；
 
     repositories {
@@ -21,10 +21,10 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
         implementation(name: 'cashcat-sdk-release-1.1.0', ext: 'aar')
     }
 
-### 兼容性说明
+#### 兼容性说明
 ![Dingtalk_20221130143847](https://user-images.githubusercontent.com/119383062/204725485-14f674a5-e8c3-4431-88c2-b77a01671a72.jpg)
 
-### 崩溃日志收集说明
+#### 崩溃日志收集说明
     //第一步： 获取系统默认的UncaughtException处理器
     mDefaultHandler = Thread.getDefaultUncaughtExceptionHandler();
     //第二步： 设置该CrashHandler为程序的默认处理器，并处理捕获异常的逻辑
@@ -36,7 +36,7 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
     //第三步： 将捕获到的异常传递给系统默认的异常处理器来处理
     mDefaultHandler.uncaughtException(thread, ex);
 
-## 添加权限
+### 添加权限
 > 接⼊此SDK，需要相关权限，请在您的App的AndroidManifest.xml⽂件中，添加如下权限：
 
     <!--必要权限-->
@@ -47,7 +47,7 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
 
 ![Dingtalk_20221130144343](https://user-images.githubusercontent.com/119383062/204726279-78a1c025-6553-4441-994f-66c84895479c.jpg)
 
-## AndroidManifest.xml配置
+### AndroidManifest.xml配置
     <application android:usesCleartextTraffic="true" >
   
         <activity
@@ -56,7 +56,7 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
             android:screenOrientation="portrait" />
     </application>
 
-## 代码混淆配置
+### 代码混淆配置
 > 请确保您的应⽤打包混淆时，请在混淆配置⽂件添加如下配置：
 
     -keep class com.wgs.sdk.**{ *;}

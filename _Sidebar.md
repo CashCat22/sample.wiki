@@ -14,7 +14,7 @@
 
 ## FAQs
 * [Problem record](https://github.com/CashCat22/sample/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%AE%B0%E5%BD%95)
-* Error Code
+* [Error Code](https://github.com/CashCat22/sample/wiki/SDK%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 
 ## Release Notes
 * ChangeLog

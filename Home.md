@@ -1,5 +1,5 @@
 ## 接入前准备
-接⼊⼴告SDK前，请您联系⼴告平台申请您的AppId，⼴告位id等。 
+_接⼊⼴告SDK前，请您联系⼴告平台申请您的AppId，⼴告位id等。_ 
 
 ### 对接流程图
 ![image](https://user-images.githubusercontent.com/119383062/204945453-14c4ebb0-3cc8-4861-a58a-070bff0d7e05.png)

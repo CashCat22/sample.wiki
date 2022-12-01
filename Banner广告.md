@@ -31,7 +31,9 @@
                 @Override
                 public void onAdSuccess() {
                     // showAd 展示广告
-                    bdAdvanceBannerAd.showAd();
+                    if (bdAdvanceBannerAd != null && bdAdvanceBannerAd.isAdReady()) {
+                        bdAdvanceBannerAd.showAd();
+                    }
                 }
                 //广告展示
                 @Override

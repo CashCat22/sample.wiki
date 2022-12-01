@@ -1,14 +1,11 @@
 ## SDK下载地址：
-http://fcdn.cashcatads.com/sdk/global_max_demo1.1.0.101.zip
+http://fcdn.cashcatads.com/sdk/global_max_demo1.1.0.zip
 
 ## 第一步：导入aar及SDK依赖
     implementation("com.applovin:applovin-sdk:+@aar")
     //cashcat sdk
-    implementation files('libs/cashcat-sdk-release-1.1.0.101.aar')
+    implementation files('libs/cashcat-sdk-release-1.1.0.aar')
     implementation files('libs/cashcat_adapter-release.aar')
-    //茄子SDK及适配包
-    implementation "com.myadsget:san-sdk:3.12.7.8.1"
-    implementation files('libs/san-cashcat-plugin-3.12.7.8.1-1.1.0.aar')
 
 ## 第二步：max自定义广告平台Adapter实现说明
 CashCat-Max插件已实现“max自定义广告平台Adapter”，开发者按第一步导入即可。
@@ -85,10 +82,11 @@ $\color{red}{建议在接入调试阶段，将CPM Price优先级设置为最高�
     </application>
 
 ## 修订历史
-### v1.1.0.101（2022.11.30）
+### v1.1.0（2022.12.01）
 
-1-添加茄子广告渠道，支持动态集成<br/>
-2-SDK优化
+1-添加isAdReady()方法，判断当前是否存在可展示的广告<br/>
+2-新增错误码-1004（没有初始化）<br/>
+3-SDK优化
 
 ### v1.0.1（2022.11.14）
 

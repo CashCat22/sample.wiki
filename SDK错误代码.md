@@ -36,6 +36,10 @@
 	    <td>网络连接异常</td>
 	</tr>
 	<tr>
+	    <td>-1004</td>
+	    <td>没有初始化，请检查是否调用BDManager.getStance().init();</td>
+	</tr>
+	<tr>
 	    <td>-1003</td>
 	    <td>图片渲染失败</td>
 	</tr>

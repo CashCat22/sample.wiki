@@ -62,7 +62,7 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
-$\color{red}{相关权限说明， ⻅下表：}$
+> 相关权限说明， ⻅下表：
 
 <table>
 	<tr>

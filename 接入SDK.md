@@ -41,6 +41,9 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
 </table>
 
 #### 崩溃日志收集说明
+> SDK内部实现了Thread.UncaughtExceptionHandler接口，用于收集崩溃日志，为了获得更好的服务，
+建议开发者可采用如下步骤处理：
+
     //第一步： 获取系统默认的UncaughtException处理器
     mDefaultHandler = Thread.getDefaultUncaughtExceptionHandler();
     //第二步： 设置该CrashHandler为程序的默认处理器，并处理捕获异常的逻辑
@@ -59,7 +62,7 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
-> 相关权限说明， ⻅下表：
+$\color{red}{相关权限说明， ⻅下表：}$
 
 <table>
 	<tr>

@@ -1,10 +1,10 @@
 ## SDK下载地址：
-https://fcdn.cashcatads.com/sdk/cashcat_topon_demo1.1.0.zip
+http://fcdn.cashcatads.com/sdk/cashcat_topon_demo1.1.1.zip
 
 ## 第一步：导入aar及SDK依赖
     //CashCat
     implementation files('libs/cashcat_topon-release.aar')
-    implementation files('libs/cashcat-sdk-release-1.1.0.aar')
+    implementation files('libs/cashcat-sdk-release-1.1.1.aar')
     
     //topon相关（根据APP接入情况选择导入）
     implementation(name: 'anythink_core', ext: 'aar')
@@ -78,6 +78,10 @@ https://fcdn.cashcatads.com/sdk/cashcat_topon_demo1.1.0.zip
 > _开发者可使用SDK压缩包中的cashcat_topon工程，自定义adapter的实现及包名修改。_
 
 ## 修订历史
+### v1.1.1（2022.12.19）
+
+1-激励视频优化
+
 ### v1.1.0（2022.12.01）
 
 1-添加isAdReady()方法，判断当前是否存在可展示的广告<br/>

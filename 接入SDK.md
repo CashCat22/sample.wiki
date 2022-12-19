@@ -18,7 +18,7 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
         //必须---GAID
         implementation 'com.google.android.gms:play-services-ads:15.0.0'
         //必须---CashCatSDK
-        implementation(name: 'cashcat-sdk-release-1.1.0', ext: 'aar')
+        implementation(name: 'cashcat-sdk-release-1.1.1', ext: 'aar')
     }
 
 #### 兼容性说明

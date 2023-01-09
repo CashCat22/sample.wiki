@@ -72,7 +72,7 @@ http://fcdn.cashcatads.com/sdk/cashcat_topon_demo1.1.1.zip
 
 **注：字段名必须一致，“app_id” 和 “adp_id” 即 应用 ID和 广告位ID，从管理后台查看**
 
-![image (5)](https://user-images.githubusercontent.com/119383062/204948324-d904725b-83c6-43fc-94d0-f60812c5e849.png)
+![image (5)](https://user-images.githubusercontent.com/119383062/211251121-f892be69-44d0-4c7e-9ae0-9387e3526144.jpg)
 
 ## 附：开发者自定义
 > _开发者可使用SDK压缩包中的cashcat_topon工程，自定义adapter的实现及包名修改。_

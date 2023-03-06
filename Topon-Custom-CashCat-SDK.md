@@ -77,28 +77,4 @@ http://fcdn.cashcatads.com/sdk/cashcat_topon_demo1.1.1.zip
 ## 附：开发者自定义
 > _开发者可使用SDK压缩包中的cashcat_topon工程，自定义adapter的实现及包名修改。_
 
-## 修订历史
-### v1.1.2（2023.03.06）
-
-1-支持跳转外部浏览器下载<br/>
-2-SDK优化
-
-### v1.1.1（2022.12.19）
-
-1-激励视频优化
-
-### v1.1.0（2022.12.01）
-
-1-添加isAdReady()方法，判断当前是否存在可展示的广告<br/>
-2-新增错误码-1004（没有初始化）<br/>
-3-SDK优化
-
-### v1.0.1（2022.11.14）
-
-1-SDK优化
-
-### v1.0.0（2022.10.26）
-
-1-适配topon: 开屏、插屏、激励视频、banner
-2-CashCat-v1.0.0
-
+## [修订历史](https://github.com/CashCat22/sample/wiki/%E4%BF%AE%E8%AE%A2%E5%8E%86%E5%8F%B2) 

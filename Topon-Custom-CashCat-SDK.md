@@ -78,6 +78,11 @@ http://fcdn.cashcatads.com/sdk/cashcat_topon_demo1.1.1.zip
 > _开发者可使用SDK压缩包中的cashcat_topon工程，自定义adapter的实现及包名修改。_
 
 ## 修订历史
+### v1.1.2（2023.03.06）
+
+1-支持跳转外部浏览器下载<br/>
+2-SDK优化
+
 ### v1.1.1（2022.12.19）
 
 1-激励视频优化

@@ -12,13 +12,13 @@ SDK接⼊推荐使⽤aar的⽅式进⾏接⼊，在[app/libs](https://github.com
     dependencies {
     
         //必须---可使用Androidx或者v7包
-        implementation 'androidx.appcompat:appcompat:1.1.0'
+        implementation 'androidx.appcompat:appcompat:1.3.0'
         //implementation 'com.android.support:appcompat-v7:28.0.0'
     
         //必须---GAID
         implementation 'com.google.android.gms:play-services-ads:15.0.0'
         //必须---CashCatSDK
-        implementation(name: 'cashcat-sdk-release-1.1.1', ext: 'aar')
+        implementation(name: 'cashcat-sdk-release-1.1.2', ext: 'aar')
     }
 
 #### 兼容性说明

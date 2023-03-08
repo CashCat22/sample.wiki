@@ -22,3 +22,4 @@
 ### Displaying Ads with Custom
 * [TopOn Custom CashCat SDK](https://github.com/CashCat22/sample/wiki/Topon-Custom-CashCat-SDK)
 * [Max Custom CashCat SDK](https://github.com/CashCat22/sample/wiki/Max-Custom-CashCat-SDK)
+* [TradPlus Custom CashCat SDK](https://github.com/CashCat22/sample/wiki/TradPlus-Custom-CashCat-SDK)

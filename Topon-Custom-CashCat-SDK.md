@@ -4,7 +4,7 @@ http://fcdn.cashcatads.com/sdk/cashcat_topon_demo1.1.2.zip
 ## 第一步：导入aar及SDK依赖
     //CashCat
     implementation files('libs/cashcat_topon-release.aar')
-    implementation files('libs/cashcat-sdk-release-1.1.2.aar')
+    implementation files('libs/cashcat-sdk-release-1.1.3.aar')
     
     //topon相关（根据APP接入情况选择导入）
     implementation(name: 'anythink_core', ext: 'aar')

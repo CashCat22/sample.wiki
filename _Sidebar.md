@@ -7,6 +7,7 @@
 * [Banner Ads](https://github.com/CashCat22/sample/wiki/Banner%E5%B9%BF%E5%91%8A)
 * [Interstitial Ads](https://github.com/CashCat22/sample/wiki/%E6%8F%92%E5%B1%8F%E5%B9%BF%E5%91%8A)
 * [Rewarded Video Ads](https://github.com/CashCat22/sample/wiki/%E6%BF%80%E5%8A%B1%E8%A7%86%E9%A2%91)
+* [Native Ads](https://github.com/CashCat22/sample/wiki/%E5%8E%9F%E7%94%9F%E5%B9%BF%E5%91%8A)
 
 ### Non standard ad
 * [Float Icon Ads](https://github.com/CashCat22/sample/wiki/%E6%B5%AE%E6%A0%87)

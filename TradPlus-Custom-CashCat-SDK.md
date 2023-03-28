@@ -4,7 +4,7 @@ http://fcdn.cashcatads.com/sdk/cashcat_tradplus_demo1.1.2.zip
 ## 第一步：导入aar及SDK依赖
     //CashCat SDK及适配包
     implementation files('libs/cashcat_adapter-release.aar')
-    implementation files('libs/cashcat-sdk-release-1.1.2.aar')
+    implementation files('libs/cashcat-sdk-release-1.1.3.aar')
     
     // TradPlus SDK
     implementation "com.tradplusad:tradplus:9.3.0.1"

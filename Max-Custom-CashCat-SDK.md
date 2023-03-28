@@ -1,5 +1,5 @@
 ## SDK下载地址：
-http://fcdn.cashcatads.com/sdk/global_max_demo1.1.2.zip
+http://fcdn.cashcatads.com/sdk/global_max_demo1.1.3.zip
 
 ## 第一步：导入aar及SDK依赖
     implementation("com.applovin:applovin-sdk:+@aar")
